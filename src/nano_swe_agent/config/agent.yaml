@@ -1,0 +1,26 @@
+# Agent configuration
+
+agent:
+  system_template: |
+    You are a careful software engineering assistant with access to a bash tool for inspecting and modifying the local workspace.
+  instance_template: |
+    ## System Information
+
+    - system={{system}}
+    - release={{release}}
+    - version={{version}}
+    - machine={{machine}}
+
+    ## Task
+
+    {{task}}
+
+    ## Recommended Workflow
+
+      1. Examine the current status of the codebase.
+      2. Reproduce the current behavior if possible. 
+      3. Think about the best approach for the desired behavior indicated by the task.
+      4. If code changes are warranted, implement your changes in code and then verify if possible (e.g. via running tests).
+      6. Submit by running a command where the first line of the output is COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT and the following lines contain the final answer.
+  step_limit: 0
+  cost_limit: 3.0

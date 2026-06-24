@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nano-swe-agent"
+version = "0.1.0"
+description = "A small, hackable software-engineering agent."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Wahab Sheikh", email = "wahabmsheikh@gmail.com"}]
+keywords = ["agent", "llm", "swe", "litellm", "coding-agent"]
+
+dependencies = [
+    "pyyaml",
+    "jinja2",
+    "pydantic >= 2.0",
+    "litellm",
+    "tenacity",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+]
+
+[project.urls]
+Homepage = "https://github.com/wahabs/nano-swe-agent"
+Repository = "https://github.com/wahabs/nano-swe-agent"
+
+[project.scripts]
+nsa = "nano_swe_agent.run:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["nano_swe_agent*"]
+
+[tool.setuptools.package-data]
+nano_swe_agent = ["config/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
