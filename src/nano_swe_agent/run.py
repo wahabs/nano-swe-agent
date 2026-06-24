@@ -1,10 +1,7 @@
 """Command-line entry point: run the agent on a task.
 
-This is where all the components meet a real task — model, environment, agent
-loop, and serializer:
-
-    nsa --demo                      # scripted run, no API key
-    nsa "your task" -m <model>      # real run via litellm
+nsa --demo                      # scripted run (no API calls)
+nsa "your task" -m <model>      # real run via litellm
 """
 
 import argparse

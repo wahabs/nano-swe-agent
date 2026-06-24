@@ -5,8 +5,6 @@ from nano_swe_agent.exceptions import FormatError
 import json
 import time
 
-
-# A "bash" tool that takes a "command" string parameter in the OpenAI function calling format.
 BASH_TOOL = {
     "type": "function",
     "function": {

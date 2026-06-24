@@ -45,7 +45,6 @@ _FIX_COMMAND = (
     "open(p, 'w').write(src.replace('a - b', 'a + b'))\" && python3 -B test_calculator.py"
 )
 
-# The script: (assistant narration, bash command) per step.
 DEMO_SCRIPT = [
     ("Let me look at the project first.", "ls && cat calculator.py"),
     ("Now I'll run the tests to see what fails.", "python3 -B test_calculator.py"),

@@ -1,9 +1,3 @@
-"""Level 9: Context Management — Fitting an agent in a finite window.
-
-Tests for truncate_output(), compact_observations(), and their wiring
-into the model and agent. Integration tests depend on Levels 1-5.
-"""
-
 import pytest
 
 from nano_swe_agent.agents.default import DefaultAgent
@@ -138,8 +132,6 @@ class TestCompactObservations:
 
 
 class TestContextIntegration:
-    """Test the wiring into the agent and model (requires Levels 1-5)."""
-
     def test_agent_compacts_old_observations(self):
         """With keep_recent_observations set, old observations should age out during a run."""
         model = make_tc_model([

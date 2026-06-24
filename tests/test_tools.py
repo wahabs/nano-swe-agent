@@ -1,8 +1,3 @@
-"""Level 2: Tool Definition & Parsing — How LLMs call tools.
-
-Tests for BASH_TOOL and parse_toolcall_actions()
-"""
-
 from unittest.mock import MagicMock
 
 import pytest

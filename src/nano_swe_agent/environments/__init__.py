@@ -1,1 +1,1 @@
-"""Environment implementations for build-your-own-agent."""
+"""Environment implementations for nano-swe-agent."""

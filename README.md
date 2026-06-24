@@ -7,12 +7,13 @@ A minimalist, extendable software engineering agent inspired by [SWE-agent](http
 The core components are:
 - **Model** — [litellm](https://github.com/BerriAI/litellm)-based API gateway to an LLM provider, with retries and cost tracking.
 - **Environment** — executor for the agent's commands (uses a local shell by default).
-- **Agent** — harness for managing the message log / context, and maintaining the loop until task completion.
+- **Agent** — harness for running the loop until task completion while managing the message log, context, and serialized trajectory.
+
 
 ```mermaid
 flowchart TD
     CLI["CLI"]
-    Agent["<b>Agent</b><br/>0. Message compaction & trajectory persistence..."]
+    Agent["<b>Agent</b><br/>"]
     Model["<b>Model</b>"]
     Env["<b>Environment</b>"]
     Provider["LLM Provider API"]
@@ -65,6 +66,8 @@ Flags:
 | `--cwd` | Working directory for the agent's commands |
 | `--cost-limit` / `--step-limit` | Override the run limits |
 | `--model-kwargs` | Extra model kwargs as JSON (or set `NSA_MODEL_KWARGS`) |
+
+By default, the agent prints its messages (model output, observations, exit signals) to STDOUT.
 
 ## Use as a library
 

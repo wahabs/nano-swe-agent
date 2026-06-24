@@ -1,4 +1,4 @@
-"""Configuration utilities for build-your-own-agent."""
+"""Configuration utilities for nano-swe-agent."""
 
 from pathlib import Path
 

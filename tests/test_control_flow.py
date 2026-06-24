@@ -1,8 +1,3 @@
-"""Level 5: Control Flow & Limits — Making the agent stoppable.
-
-Tests for step_limit, cost_limit, submission detection, and FormatError recovery.
-"""
-
 import pytest
 
 from nano_swe_agent.agents.default import DefaultAgent

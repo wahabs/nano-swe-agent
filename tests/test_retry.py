@@ -1,9 +1,3 @@
-"""Level 7: Retry & Resilience — Surviving the real world.
-
-Tests for retry() utility and LitellmModel.
-All tests use mocks — no API key needed.
-"""
-
 import logging
 from unittest.mock import MagicMock, patch
 
@@ -47,7 +41,6 @@ class TestRetry:
     def test_exponential_backoff(self):
         """Retry should use exponential backoff."""
         retrier = retry(logger=logging.getLogger("test"), abort_exceptions=[])
-        # Check that wait strategy is configured
         assert retrier.wait is not None
 
     def test_stops_after_max_attempts(self):

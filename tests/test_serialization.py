@@ -1,8 +1,3 @@
-"""Level 8: Serialization & Trajectory — Learning from the agent.
-
-Tests for DefaultAgent.serialize() and save().
-"""
-
 import json
 import tempfile
 from pathlib import Path
@@ -97,7 +92,6 @@ class TestSerialization:
         agent = self._run_agent()
         data = agent.save(None)
         assert "info" in data
-        # No file should have been created
 
     def test_creates_parent_dirs(self):
         """save() should create parent directories if they don't exist."""

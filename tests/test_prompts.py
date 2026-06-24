@@ -1,8 +1,3 @@
-"""Level 6: Prompt Engineering — The agent's brain.
-
-Tests for system_template and instance_template in agent.yaml.
-"""
-
 import platform
 
 import pytest
@@ -33,7 +28,6 @@ class TestPromptTemplates:
             **yaml_config["agent"],
         )
         agent.extra_template_vars = {"task": "test task"}
-        # Should not raise
         rendered = agent._render_template(agent.config.system_template)
         assert len(rendered) > 0
 
@@ -61,7 +55,6 @@ class TestPromptTemplates:
         )
         agent.extra_template_vars = {"task": "test"}
         rendered = agent._render_template(agent.config.instance_template)
-        # Should contain some system info (platform, arch, etc.)
         uname = platform.uname()
         assert uname.system in rendered or uname.machine in rendered
 

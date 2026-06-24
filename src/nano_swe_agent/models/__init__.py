@@ -1,4 +1,4 @@
-"""Model implementations for build-your-own-agent."""
+"""Model implementations for nano-swe-agent."""
 
 import threading
 

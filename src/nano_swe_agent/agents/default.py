@@ -83,8 +83,8 @@ class DefaultAgent:
         self.extra_template_vars = {"task": task, **kwargs}
 
         self.messages = [
-            self.model.format_message(role="system", content=self._render_template(self.config.system_template)), # e.g. "you are a coding agent..."
-            self.model.format_message(role="user", content=self._render_template(self.config.instance_template)), # e.g. "please solve {{task}}..."
+            self.model.format_message(role="system", content=self._render_template(self.config.system_template)),
+            self.model.format_message(role="user", content=self._render_template(self.config.instance_template)),
         ]
 
         while True:
@@ -176,7 +176,7 @@ class DefaultAgent:
         saved = self.serialize(*extra_dicts)
 
         if path:
-            path = Path(path) # account for `path` being a str
+            path = Path(path)
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(json.dumps(saved, indent=2, default=str))
 

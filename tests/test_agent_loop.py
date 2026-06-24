@@ -1,9 +1,3 @@
-"""Level 4: The Agent Loop — The heart of the agent.
-
-Tests for DefaultAgent.run(), step(), query(), execute_actions()
-and exception hierarchy.
-"""
-
 import pytest
 
 from nano_swe_agent.agents.default import DefaultAgent
@@ -140,7 +134,5 @@ class TestAgentLoop:
     def test_check_finished_requires_returncode_zero(self):
         """_check_finished should only trigger on returncode 0."""
         env = LocalEnvironment()
-        # This should NOT raise Submitted because the command fails
         result = env.execute({"command": "echo 'COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT' && exit 1"})
-        # If we get here without Submitted being raised, test passes
         assert result["returncode"] != 0

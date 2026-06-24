@@ -1,8 +1,3 @@
-"""Level 3: Observation Formatting — Closing the feedback loop.
-
-Tests for format_toolcall_observation_messages()
-"""
-
 import pytest
 
 from nano_swe_agent.models.tools import format_toolcall_observation_messages

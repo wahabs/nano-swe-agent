@@ -1,10 +1,3 @@
-"""Level 10 (Capstone): Run the agent end to end.
-
-These tests run the scripted demo — a real agent run over real subprocesses,
-with only the model's responses pre-scripted. They exercise Levels 1-5 and 8
-together, so finish those first.
-"""
-
 import json
 import shutil
 import subprocess

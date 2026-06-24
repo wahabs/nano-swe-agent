@@ -1,8 +1,3 @@
-"""Level 1: The Environment — Teaching the agent to act.
-
-Tests for LocalEnvironment.execute()
-"""
-
 import os
 import tempfile
 from pathlib import Path
@@ -13,7 +8,6 @@ from nano_swe_agent.environments.local import LocalEnvironment, LocalEnvironment
 
 
 class TestLocalEnvironmentExecute:
-    """Test suite for Level 1: Environment execution."""
 
     def test_execute_echo(self):
         """Basic command execution should capture output."""

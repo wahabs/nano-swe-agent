@@ -1,4 +1,4 @@
-"""Shared fixtures and helpers for build-your-own-agent tests."""
+"""Shared fixtures and helpers for nano-swe-agent tests."""
 
 import json
 import threading
